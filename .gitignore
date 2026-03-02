@@ -1,0 +1,6 @@
+.DS_Store
+vscode-chat-extension/node_modules/
+vscode-chat-extension/out/
+vscode-chat-extension/.env
+vscode-chat-extension/data/
+*.log

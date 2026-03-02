@@ -1,0 +1,7 @@
+Refund policy:
+- Full refund is available within 14 days of purchase.
+- After 14 days, refunds are not available.
+
+Escalation policy:
+- Billing issues are escalated to the finance team.
+- Security incidents are escalated immediately to the security on-call engineer.
